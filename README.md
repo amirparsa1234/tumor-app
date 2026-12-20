@@ -3,6 +3,8 @@
 A lightweight web app for **brain tumor classification** built with **FastAPI** and **TensorFlow Lite**.  
 Runs entirely on CPU and provides a simple web UI for image upload and prediction.
 
+Course project for Fundamentals of Data Mining (Fall 2025), Islamic Azad University, South Tehran Branch. The model is trained in [tumor-model](https://github.com/amirparsa1234/tumor-model), which started from a public Kaggle notebook. Not for medical use.
+
 ---
 
 ## 🚀 Run with Docker (Recommended)
